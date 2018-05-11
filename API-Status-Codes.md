@@ -14,5 +14,5 @@ As the focus here is the responses you'll most commonly see while working on an 
   * 404 - Not Found: The requested resource doesn't exist.
   * 409 - Conflict: (E.G. An edit conflict between two simultaneous updates)
 
-$ 5XX Server Error
+* 5XX Server Error
   * 500 - Internal Server Error: The bane of clients everywhere. This means that the server made a mistake and the client can do nothing but try again later.
