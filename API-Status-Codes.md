@@ -8,7 +8,7 @@ As the focus here is the responses you'll most commonly see while working on an 
   * 204 - No Content: Successful request that has no return value. (E.G. A Delete request)
 
 * 4XX Client Error
-  * 400 - Bad Request: The request sent to the consumer is wrong. (E.G. the json sent can't be parsed)
+  * 400 - Bad Request: The request sent to the consumer is malformed. (E.G. the json sent can't be parsed)
   * 401 - Unauthorized: No, or invalid, authorization credentials were provided.
   * 403 - Forbidden: Authentication succeeded, but the authenticated user does not have access to the requested resource.
   * 404 - Not Found: The requested resource doesn't exist.
